@@ -1,0 +1,343 @@
+version: 1
+scope: book
+languages: [en, fa, ar, fr, es, pt, ru, zh, hi, ur, ja, id]
+terms:
+  - source: ولایت فقیه
+    kind: concept
+    note: "guardianship of the jurist, central political-doctrinal concept in this book"
+    render:
+      en: "Wilayat al-Faqih"
+      fa: "ولایت فقیه"
+      ar: "ولاية الفقيه"
+      fr: "Wilayat al-Faqih"
+      es: "Wilayat al-Faqih"
+      pt: "Wilayat al-Faqih"
+      ru: "Вилаят аль-факих"
+      zh: "法学家监护权"
+      hi: "विलायत-ए-फ़क़ीह"
+      ur: "ولایتِ فقیہ"
+      ja: "ウィラーヤト・アル＝ファキーフ"
+      id: "Wilayatul Faqih"
+
+  - source: عصر غیبت
+    kind: concept
+    note: "the era of the Imam's occultation"
+    render:
+      en: "era of occultation"
+      fa: "عصر غیبت"
+      ar: "عصر الغيبة"
+      fr: "ère de l'occultation"
+      es: "era de la ocultación"
+      pt: "era da ocultação"
+      ru: "эпоха сокрытия"
+      zh: "隐遁时代"
+      hi: "ग़ैबत का दौर"
+      ur: "عصرِ غیبت"
+      ja: "隠蔽の時代"
+      id: "era kegaiban"
+
+  - source: عصمت
+    kind: concept
+    note: "infallibility attributed to prophets and Imams"
+    render:
+      en: "infallibility"
+      fa: "عصمت"
+      ar: "العصمة"
+      fr: "infaillibilité"
+      es: "infalibilidad"
+      pt: "infalibilidade"
+      ru: "непогрешимость"
+      zh: "无谬性"
+      hi: "इस्मत"
+      ur: "عصمت"
+      ja: "無謬性"
+      id: "ishmah"
+
+  - source: غیر معصوم
+    kind: concept
+    note: "fallible ruler or person, contrasted with the infallible Imam"
+    render:
+      en: "non-infallible"
+      fa: "غیر معصوم"
+      ar: "غير معصوم"
+      fr: "non-infaillible"
+      es: "no infalible"
+      pt: "não infalível"
+      ru: "не непорочный"
+      zh: "非无谬者"
+      hi: "ग़ैर-मासूम"
+      ur: "غیر معصوم"
+      ja: "非無謬者"
+      id: "non-maksum"
+
+  - source: نهی از قیام
+    kind: concept
+    note: "hadith prohibition against premature armed uprising before the Mahdi's appearance"
+    render:
+      en: "prohibition of uprising"
+      fa: "نهی از قیام"
+      ar: "النهي عن القيام"
+      fr: "interdiction de la révolte"
+      es: "prohibición del levantamiento"
+      pt: "proibição do levante"
+      ru: "запрет на восстание"
+      zh: "禁止起义"
+      hi: "क़ियाम की मनाही"
+      ur: "قیام کی ممانعت"
+      ja: "蜂起の禁止"
+      id: "larangan pemberontakan"
+
+  - source: انجمن حجتیه
+    kind: name
+    note: "the Hojjatiyeh Society founded in Iran by Shaykh Mahmud Halabi"
+    render:
+      en: "Hojjatiyeh Society"
+      fa: "انجمن حجتیه"
+      ar: "جمعية الحجتية"
+      fr: "Société Hojjatiyeh"
+      es: "Sociedad Hojjatiyeh"
+      pt: "Sociedade Hojjatiyeh"
+      ru: "Общество Ходжатийе"
+      zh: "胡贾蒂耶协会"
+      hi: "अंजुमन हुज्जतिया"
+      ur: "انجمن حجتیہ"
+      ja: "ホッジャティーイェ協会"
+      id: "Asosiasi Hojjatiyeh"
+
+  - source: شیخ محمود حلبی
+    kind: name
+    note: "founder of the Hojjatiyeh Society"
+    render:
+      en: "Shaykh Mahmud Halabi"
+      fa: "شیخ محمود حلبی"
+      ar: "الشيخ محمود الحلبي"
+      fr: "Cheikh Mahmoud Halabi"
+      es: "Sheij Mahmud Halabi"
+      pt: "Xeque Mahmud Halabi"
+      ru: "шейх Махмуд Халаби"
+      zh: "谢赫马哈茂德·哈拉比"
+      hi: "शैख़ महमूद हलबी"
+      ur: "شیخ محمود حلبی"
+      ja: "シャイフ・マフムード・ハラビー"
+      id: "Syaikh Mahmud Halabi"
+
+  - source: آیة الله بروجردی
+    kind: name
+    note: "Grand Ayatollah Seyyed Hossein Borujerdi"
+    render:
+      en: "Ayatollah Borujerdi"
+      fa: "آیت‌الله بروجردی"
+      ar: "آية الله البروجردي"
+      fr: "Ayatollah Boroujerdi"
+      es: "Ayatolá Boruyerdi"
+      pt: "Aiatolá Borujerdi"
+      ru: "аятолла Боруджерди"
+      zh: "阿亚图拉博鲁杰迪"
+      hi: "आयतुल्लाह बुरूजर्दी"
+      ur: "آیت اللہ بروجردی"
+      ja: "アーヤトッラー・ボルージェルディー"
+      id: "Ayatullah Borujerdi"
+
+  - source: مرحوم خوئی
+    kind: name
+    note: "Grand Ayatollah Sayyid Abu al-Qasim al-Khu'i"
+    render:
+      en: "Ayatollah al-Khu'i"
+      fa: "مرحوم خویی"
+      ar: "المرحوم الخوئي"
+      fr: "défunt al-Khou'i"
+      es: "difunto al-Jui"
+      pt: "falecido al-Khui"
+      ru: "покойный аль-Хои"
+      zh: "已故霍伊"
+      hi: "मरहूम ख़ोई"
+      ur: "مرحوم خوئی"
+      ja: "故フーイー師"
+      id: "almarhum al-Khui"
+
+  - source: مرحوم شریعتمداری
+    kind: name
+    note: "Grand Ayatollah Mohammad Kazem Shariatmadari"
+    render:
+      en: "Ayatollah Shariatmadari"
+      fa: "مرحوم شریعتمداری"
+      ar: "المرحوم شريعتمداري"
+      fr: "défunt Chariatmadari"
+      es: "difunto Shariatmadari"
+      pt: "falecido Shariatmadari"
+      ru: "покойный Шариатмадари"
+      zh: "已故沙里亚特马达里"
+      hi: "मरहूम शरीअतमदारी"
+      ur: "مرحوم شریعتمداری"
+      ja: "故シャリーアトマダーリー師"
+      id: "almarhum Syariatmadari"
+
+  - source: سید احمد خوانساری
+    kind: name
+    note: "Ayatollah Sayyid Ahmad Khwansari"
+    render:
+      en: "Sayyid Ahmad Khwansari"
+      fa: "سید احمد خوانساری"
+      ar: "السيد أحمد الخوانساري"
+      fr: "Sayyid Ahmad Khwansari"
+      es: "Sayyid Ahmad Jwansari"
+      pt: "Sayyid Ahmad Khwansari"
+      ru: "Сайид Ахмад Хвансари"
+      zh: "赛义德·艾哈迈德·汉萨里"
+      hi: "सैयद अहमद ख़्वानसारी"
+      ur: "سید احمد خوانساری"
+      ja: "サイイド・アフマド・ハーンサーリー"
+      id: "Sayyid Ahmad Khwansari"
+
+  - source: سید محسن حکیم
+    kind: name
+    note: "Grand Ayatollah Sayyid Muhsin al-Hakim"
+    render:
+      en: "Sayyid Muhsin al-Hakim"
+      fa: "سید محسن حکیم"
+      ar: "السيد محسن الحكيم"
+      fr: "Sayyid Muhsin al-Hakim"
+      es: "Sayyid Muhsin al-Hakim"
+      pt: "Sayyid Muhsin al-Hakim"
+      ru: "Сайид Мухсин аль-Хаким"
+      zh: "赛义德·穆赫辛·哈基姆"
+      hi: "सैयद मोहसिन हकीम"
+      ur: "سید محسن حکیم"
+      ja: "サイイド・ムフスィン・アル＝ハキーム"
+      id: "Sayyid Muhsin al-Hakim"
+
+  - source: مرحوم میلانی
+    kind: name
+    note: "Grand Ayatollah Sayyid Mohammad Hadi Milani"
+    render:
+      en: "Ayatollah Milani"
+      fa: "مرحوم میلانی"
+      ar: "المرحوم الميلاني"
+      fr: "défunt Milani"
+      es: "difunto Milani"
+      pt: "falecido Milani"
+      ru: "покойный Милани"
+      zh: "已故米拉尼"
+      hi: "मरहूम मीलानी"
+      ur: "مرحوم میلانی"
+      ja: "故ミーラーニー師"
+      id: "almarhum Milani"
+
+  - source: شیخ مفید
+    kind: name
+    note: "classical Twelver Shi'i theologian and jurist"
+    render:
+      en: "Shaykh al-Mufid"
+      fa: "شیخ مفید"
+      ar: "الشيخ المفيد"
+      fr: "Cheikh al-Mufid"
+      es: "Sheij al-Mufid"
+      pt: "Xeque al-Mufid"
+      ru: "шейх аль-Муфид"
+      zh: "谢赫穆菲德"
+      hi: "शैख़ मुफ़ीद"
+      ur: "شیخ مفید"
+      ja: "シャイフ・アル＝ムフィード"
+      id: "Syaikh al-Mufid"
+
+  - source: شیخ انصاری
+    kind: name
+    note: "Shaykh Murtada al-Ansari, leading 19th-century jurist"
+    render:
+      en: "Shaykh al-Ansari"
+      fa: "شیخ انصاری"
+      ar: "الشيخ الأنصاري"
+      fr: "Cheikh al-Ansari"
+      es: "Sheij al-Ansari"
+      pt: "Xeque al-Ansari"
+      ru: "шейх аль-Ансари"
+      zh: "谢赫安萨里"
+      hi: "शैख़ अंसारी"
+      ur: "شیخ انصاری"
+      ja: "シャイフ・アル＝アンサーリー"
+      id: "Syaikh al-Ansari"
+
+  - source: سید بن طاووس
+    kind: name
+    note: "Sayyid Ibn Tawus, 13th-century Shi'i scholar and author"
+    render:
+      en: "Sayyid Ibn Tawus"
+      fa: "سید بن طاووس"
+      ar: "السيد ابن طاووس"
+      fr: "Sayyid Ibn Tawus"
+      es: "Sayyid Ibn Tawus"
+      pt: "Sayyid Ibn Tawus"
+      ru: "Сайид ибн Тавус"
+      zh: "赛义德·伊本·塔乌斯"
+      hi: "सैयद इब्न तावूस"
+      ur: "سید ابن طاؤس"
+      ja: "サイイド・イブン・ターウース"
+      id: "Sayyid Ibn Thawus"
+
+  - source: ثواب الاعمال
+    kind: title
+    note: "hadith book Thawab al-A'mal by Shaykh al-Saduq"
+    render:
+      en: "Thawab al-A'mal"
+      fa: "ثواب الاعمال"
+      ar: "ثواب الأعمال"
+      fr: "Thawab al-A'mal"
+      es: "Thawab al-A'mal"
+      pt: "Thawab al-A'mal"
+      ru: "Саваб аль-амаль"
+      zh: "善行之赏"
+      hi: "सवाबुल आमाल"
+      ur: "ثواب الاعمال"
+      ja: "サワーブ・アル＝アァマール"
+      id: "Tsawab al-A'mal"
+
+  - source: الفصول العشره فی الغیبه
+    kind: title
+    note: "treatise on the occultation by Shaykh al-Mufid"
+    render:
+      en: "al-Fusul al-Ashara fi al-Ghayba"
+      fa: "الفصول العشره فی الغیبه"
+      ar: "الفصول العشرة في الغيبة"
+      fr: "al-Fusul al-Ashara fi al-Ghayba"
+      es: "al-Fusul al-Ashara fi al-Ghayba"
+      pt: "al-Fusul al-Ashara fi al-Ghayba"
+      ru: "аль-Фусуль аль-ашара фи ль-гайба"
+      zh: "隐遁十章"
+      hi: "अल-फ़ुसूल अल-अशरा फ़िल ग़ैबा"
+      ur: "الفصول العشرہ فی الغیبہ"
+      ja: "アル＝フスール・アル＝アシャラ・フィー・アル＝ガイバ"
+      id: "al-Fusul al-Asyarah fi al-Ghaibah"
+
+  - source: تنبیه الامة
+    kind: title
+    note: "treatise Tanbih al-Umma wa Tanzih al-Milla by Mirza Na'ini"
+    render:
+      en: "Tanbih al-Umma"
+      fa: "تنبیه الامة"
+      ar: "تنبيه الأمة"
+      fr: "Tanbih al-Umma"
+      es: "Tanbih al-Umma"
+      pt: "Tanbih al-Umma"
+      ru: "Танбих аль-умма"
+      zh: "醒世论"
+      hi: "तम्बीहुल उम्मा"
+      ur: "تنبیہ الامۃ"
+      ja: "タンビーフ・アル＝ウンマ"
+      id: "Tanbih al-Ummah"
+
+  - source: البیان فی تفسیر القرآن
+    kind: title
+    note: "Qur'anic exegesis introduction by Ayatollah al-Khu'i"
+    render:
+      en: "al-Bayan fi Tafsir al-Qur'an"
+      fa: "البیان فی تفسیر القرآن"
+      ar: "البيان في تفسير القرآن"
+      fr: "al-Bayan fi Tafsir al-Qur'an"
+      es: "al-Bayan fi Tafsir al-Qur'an"
+      pt: "al-Bayan fi Tafsir al-Qur'an"
+      ru: "аль-Баян фи тафсир аль-Куран"
+      zh: "古兰经释义导论"
+      hi: "अल-बयान फ़ी तफ़्सीरिल क़ुरआन"
+      ur: "البیان فی تفسیر القرآن"
+      ja: "アル＝バヤーン・フィー・タフスィール・アル＝クルアーン"
+      id: "al-Bayan fi Tafsir al-Qur'an"

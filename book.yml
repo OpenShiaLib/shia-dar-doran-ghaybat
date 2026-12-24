@@ -1,0 +1,28 @@
+---
+slug: shia-dar-doran-ghaybat
+source_id: "Tarid"
+source_key: "tarid-fa-shia-dar-doran-ghaybat"
+title:
+  original: "شیعه در دوران غیبت: شیعیان، ناسازگار با حکومت‌ها"
+  en: "The Shia in the Era of Occultation"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (republished with permission of the collection owner)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "54c0bdeeff3f3190007b07e73865edf029fe9cea8c672739ef0fcb5b79d776be"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: planned  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "canonical-json"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: false
