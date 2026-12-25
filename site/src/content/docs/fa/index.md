@@ -20,6 +20,17 @@ hero:
   <p class="eshia-lang-bar-title">زبان‌های موجود</p>
   <div class="eshia-lang-pills">
     <span class="eshia-lang-pill is-active" dir="rtl" aria-current="page">فارسی</span>
+    <a class="eshia-lang-pill" dir="rtl" href="../ar/">العربية</a>
+    <a class="eshia-lang-pill" dir="rtl" href="../ur/">اردو</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../en/">English</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../fr/">Français</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../es/">Español</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../pt/">Português</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ru/">Русский</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../zh/">中文</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../hi/">हिन्दी</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ja/">日本語</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../id/">Bahasa Indonesia</a>
   </div>
 </nav>
 

@@ -32,16 +32,44 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Paragraphs | 1,201 |
 | Footnote references | 0 |
 | Words | 33,926 |
-| Languages in this repository | `fa` |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/fa/book.json`, the single source of truth for every build.
+
+## Translations
+
+- `ar` (Arabic) — on branch `lang/ar`
+- `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
+
+Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
 ## Downloads
 
 Pre-built binaries are published to GitHub Releases ([`latest-exports`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest)):
 
-- **EPUB 3:** [`shia-dar-doran-ghaybat-fa.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fa.epub)
-- **Print PDF:** [`shia-dar-doran-ghaybat-fa.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fa.pdf)
+| Lang | EPUB 3 | Print PDF | Read online |
+|---|---|---|---|
+| `fa` (source) | [`shia-dar-doran-ghaybat-fa.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fa.epub) | [`shia-dar-doran-ghaybat-fa.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fa.pdf) | [fa](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/fa/) |
+| `en` | [`shia-dar-doran-ghaybat-en.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-en.epub) | [`shia-dar-doran-ghaybat-en.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-en.pdf) | [en](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/en/) |
+| `ar` | [`shia-dar-doran-ghaybat-ar.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ar.epub) | [`shia-dar-doran-ghaybat-ar.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ar.pdf) | [ar](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/ar/) |
+| `ur` | [`shia-dar-doran-ghaybat-ur.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ur.epub) | [`shia-dar-doran-ghaybat-ur.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ur.pdf) | [ur](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/ur/) |
+| `fr` | [`shia-dar-doran-ghaybat-fr.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fr.epub) | [`shia-dar-doran-ghaybat-fr.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-fr.pdf) | [fr](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/fr/) |
+| `es` | [`shia-dar-doran-ghaybat-es.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-es.epub) | [`shia-dar-doran-ghaybat-es.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-es.pdf) | [es](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/es/) |
+| `pt` | [`shia-dar-doran-ghaybat-pt.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-pt.epub) | [`shia-dar-doran-ghaybat-pt.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-pt.pdf) | [pt](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/pt/) |
+| `ru` | [`shia-dar-doran-ghaybat-ru.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ru.epub) | [`shia-dar-doran-ghaybat-ru.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ru.pdf) | [ru](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/ru/) |
+| `zh` | [`shia-dar-doran-ghaybat-zh.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-zh.epub) | [`shia-dar-doran-ghaybat-zh.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-zh.pdf) | [zh](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/zh/) |
+| `hi` | [`shia-dar-doran-ghaybat-hi.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-hi.epub) | [`shia-dar-doran-ghaybat-hi.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-hi.pdf) | [hi](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/hi/) |
+| `ja` | [`shia-dar-doran-ghaybat-ja.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ja.epub) | [`shia-dar-doran-ghaybat-ja.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-ja.pdf) | [ja](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/ja/) |
+| `id` | [`shia-dar-doran-ghaybat-id.epub`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-id.epub) | [`shia-dar-doran-ghaybat-id.pdf`](https://github.com/OpenShiaLib/shia-dar-doran-ghaybat/releases/latest/download/shia-dar-doran-ghaybat-id.pdf) | [id](https://OpenShiaLib.github.io/shia-dar-doran-ghaybat/id/) |
 
 ## Builds
 
