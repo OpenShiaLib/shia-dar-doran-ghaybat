@@ -9,14 +9,8 @@
   "tarid-shia-dar-doran-ghaybat.json"
  ],
  "stats": {
-  "files": 29,
-  "blocks": 1215,
-  "pages": 0,
-  "footnotes": 0,
-  "images": 0,
-  "unresolved_anchors": 0,
-  "volumes": 1,
-  "volumes_skipped_corrupt": 0
+  "chapters": 29,
+  "blocks": 1212
  },
  "chapters": [
   {
@@ -380,11 +374,13 @@
     },
     {
      "type": "p",
-     "text": "“I shall surely punish every subject in Islam who obeys a tyrannical leader who is not from God (Mighty and Majestic), even if those subjects are righteous and God-fearing in their deeds.”"
+     "text": "«لاُعَذِّبَنَّ كُلَّ رَعِيَّةٍ في الإسلامِ أطاعَتْ إماما جائرا لَيسَ مِنَ اللّه ِ عزّ و جلّ و إنْ كانَتِ الرَّعِيَّةُ في أعمالِها بَرَّةً تَقِيّةً».",
+     "quote_lang": "ar"
     },
     {
      "type": "p",
-     "text": "God (Mighty and Majestic) has said: I shall punish every subject among the subjects of Islam who obeys a tyrannical leader who is not from God (Mighty and Majestic), even though those subjects be righteous and God-fearing in their deeds."
+     "text": "God (Mighty and Majestic) has said: I shall punish every subject among the subjects of Islam who obeys a tyrannical leader who is not from God (Mighty and Majestic), even though those subjects be righteous and God-fearing in their deeds.",
+     "trans_of_prev": true
     },
     {
      "type": "p",
@@ -433,7 +429,11 @@
     },
     {
      "type": "p",
-     "text": "He said: They are the hasteners who sought the hastening and earlier arrival of God's command before its appointed time; and the brought-near [those who hold that relief is near] were saved. And the fortresses remain firm upon their pegs and stakes. Remain in your own houses [do not engage in political and social activity, and remain neutral], for the dust of tribulations harms only the one who stirs it up."
+     "text": "He said: They are the very same hasteners who sought to hasten and bring about God's command sooner than its appointed time; and the muqarrabun [those who hold that the relief is near] were saved, while the fortresses remain firm upon their foundations and pegs."
+    },
+    {
+     "type": "p",
+     "text": "Remain in your homes [do not engage in political or social activity, and remain neutral], for the dust of seditions harms only the one who stirs it up."
     },
     {
      "type": "p",
@@ -521,7 +521,11 @@
     },
     {
      "type": "p",
-     "text": "That Imam (peace be upon him) said: The night in this place is the second, 'Umar ibn al-Khattab (may God's curse be upon him), who cast his black veil over Amir al-Mu'minin (peace be upon him) in his rule which was made available to him, and Amir al-Mu'minin (peace be upon him) bore patience against their rule until it came to an end; and as for the day, it is the Qa'im from us, the Ahl al-Bayt (the Prophet's Household), who, whenever he rises, his rule shall prevail over falsehood, and in the Holy Qur'an parables have been set forth for the people which none knows but us."
+     "text": "That Imam said: The second night here is 'Umar ibn al-Khattab (may God's curse be upon him), who cast his black veil over Amir al-Mu'minin (peace be upon him) during the dominion that was made available to him, and he remained patient with their dominion until it came to an end;"
+    },
+    {
+     "type": "p",
+     "text": "And as for the day, it is that very Qa'im from among us, the Ahl al-Bayt (the Prophet's Household), who, when he rises, his dominion shall prevail over falsehood; and in the Holy Qur'an parables have been set forth for the people which none knows but us."
     },
     {
      "type": "p",
@@ -711,7 +715,15 @@
     },
     {
      "type": "p",
-     "text": "They [the infallible Imams (peace be upon them)] always refrained from confronting the holders of power and the caliphate and from interfering in the affairs of sovereignty, and they did not permit armed uprising against them; and they also recommended this matter to their followers under the heading of the necessity of taqiyya. Indeed, they would sometimes severely rebuke certain of their own relatives and kinsmen who took up armed struggle against them, and would condemn their action, saying: Armed uprising is not possible until several matters [the five certain signs] have occurred. But after the martyrdom of His Holiness Hasan ibn 'Ali, according to the unseen reports, the time of the existence of those who did not permit armed struggle — that is, the same Imams of the earlier time — came to an end, and the time of the existence of one who will permit this action and will certainly assume the leadership of this undertaking arrived."
+     "text": "They [the infallible Imams (peace be upon them)] always refrained from confronting the holders of power and the caliphate and from involvement in the affairs of rule, and they did not permit armed uprising against them; and they also recommended this to their followers under the title of the necessity of taqiyya."
+    },
+    {
+     "type": "p",
+     "text": "To the extent that they sometimes severely rebuked some of their own kinsmen and relatives who undertook armed struggle against them, and condemned their action, saying: \"Armed uprising is not possible until several matters [the five definitive signs] have come to pass.\""
+    },
+    {
+     "type": "p",
+     "text": "But after the martyrdom of Hasan ibn 'Ali, according to the unseen reports that those same Imams of earlier times had given, the time of the existence of those who did not permit armed struggle passed, and the time of the existence of one who permits this action and will certainly assume the leadership of this task arrived."
     },
     {
      "type": "p",
@@ -812,7 +824,11 @@
     },
     {
      "type": "p",
-     "text": "In completion of this hadith, Imam Muhammad al-Baqir (peace be upon him) narrates from Amir al-Mu'minin (peace be upon him): Verily that [the factor of sharing or not sharing in the deeds of others] is satisfaction and anger. It was none other than one man who hamstrung the she-camel of Salih, but since others were pleased with his act, the punishment befell all of them... When an oppressive and wrongful leader appears, whoever is content with his rule and aids him in his oppression and tyranny, then indeed that tyrannical leader is his leader, and he will be a partner and sharer with that tyrannical leader in oppression and tyranny."
+     "text": "In completion of this hadith, Imam Muhammad al-Baqir narrates from Amir al-Mu'minin (peace be upon him):"
+    },
+    {
+     "type": "p",
+     "text": "\"Indeed that [the factor in sharing or not sharing in the deeds of others] is approval and anger; and it was none but one man who hamstrung the she-camel of Salih, yet because others were pleased with his deed, punishment came upon all of them... When an unjust and wrongful leader appears, whoever is content with his rule and aids him in his oppression and tyranny, then indeed that tyrannical leader is his leader, and he shall be a partner and sharer with that tyrannical leader in oppression and tyranny.\""
     },
     {
      "type": "p",
@@ -2156,7 +2172,11 @@
     },
     {
      "type": "p",
-     "text": "The duty of government is to provide welfare, tranquility, and security for the people, not to bring people to Paradise. It has been reported from His Holiness Amir al-Mu'minin that:"
+     "text": "The duty of government is to secure the welfare, comfort, and security of the people, not to bring the people to Paradise."
+    },
+    {
+     "type": "p",
+     "text": "It has been reported from Amir al-Mu'minin that:"
     },
     {
      "type": "p",
@@ -2220,7 +2240,11 @@
     },
     {
      "type": "p",
-     "text": "First, jihad in the path of God is realized only in the company of the infallible Imam. That is, any kind of armed struggle, with whatever motive, if it is not undertaken in the direct company of the infallible Imam, is not reckoned as jihad, and the reward of merit does not apply to it. Shaykh al-Saduq (may God have mercy on him), after citing five hadiths in explanation of the reward of jihad in the path of God in the company of the just Imam, writes that what is meant by the sword in these reports is weaponry in general, and whenever it is employed by the permission of the just Imam, it is the key to Paradise; otherwise it will be the key to Hell."
+     "text": "First, jihad in the way of God is realized only in the company of the infallible Imam. That is, any kind of armed struggle, with whatever motive, if it is not in the direct company of the infallible Imam, is not counted as jihad, and the reward of merit does not apply to it."
+    },
+    {
+     "type": "p",
+     "text": "al-Saduq (may God have mercy upon him), after citing five hadiths in explanation of the reward of jihad in the way of God in the company of the just Imam, writes that what is meant by the sword in these reports is arms in general, and whenever it is used by the permission of the just Imam, it is the key to Paradise; otherwise it will be the key to Hell."
     },
     {
      "type": "p",
@@ -2513,7 +2537,11 @@
     },
     {
      "type": "p",
-     "text": "Politics, even in its marginal position vis-à-vis religion, was considered the arena of action of the pure Imams. The important characteristic that granted them the capacity to exercise their exclusive rights in politics was infallibility, in the sense of being free from error and sin. The exclusivity of these non-acquired attributes, alongside the other unattainable virtues of the Twelve Imams, deprived others of the right to independent presence in the political arena."
+     "text": "Politics, even in its marginal position vis-à-vis religion, was considered the arena of action of the Imams of Purity."
+    },
+    {
+     "type": "p",
+     "text": "The important feature that granted them the capacity to exercise their exclusive rights in politics was infallibility, in the sense of being free from error and sin. The exclusivity of these non-acquired attributes, alongside the other unattainable virtues of the Twelve Imams, deprived others of the right to an independent presence in the political arena."
     },
     {
      "type": "p",
@@ -4239,11 +4267,13 @@
     },
     {
      "type": "p",
-     "text": "Be modest in bearing and do not make yourself well-known; keep your person hidden so that you will not be mentioned and known; keep secrets and remain silent, and you will be safe — and he pointed with his hand to his chest — you will gladden the righteous and enrage the wicked — and he pointed with his hand to the common people."
+     "text": "تَبَذَّلْ و لا تُشهَّرْ، وأخْفِ شَخْصَكَ لِئلاّ تُذْكَرَ و تُعْلَمَ، واكْتُمْ واصْمُتْ تَسْلَمْ — و أوْمأَ بِيَدِهِ إلى صَدرِهِ — تَسُرُّ الأبْرارَ، و تَغيظُ الفُجّارَ — و أومَأَ بِيَدِهِ إلى العامَّةِ -.",
+     "quote_lang": "ar"
     },
     {
      "type": "p",
-     "text": "Be simple in your dress and do not make yourself renowned; keep yourself concealed so that you will not be remembered and become a subject of talk; be a keeper of secrets and be silent, so that you may remain sound and secure — then he pointed with his hand to his chest and continued — so that you may gladden the righteous and enrage the wicked — and he pointed with his hand to the common people [the opponents and the followers of the coup of Saqifa]."
+     "text": "Be simple in your dress and do not make yourself renowned; keep yourself concealed so that you will not be remembered and become a subject of talk; be a keeper of secrets and be silent, so that you may remain sound and secure — then he pointed with his hand to his chest and continued — so that you may gladden the righteous and enrage the wicked — and he pointed with his hand to the common people [the opponents and the followers of the coup of Saqifa].",
+     "trans_of_prev": true
     },
     {
      "type": "p",
@@ -4359,11 +4389,13 @@
     },
     {
      "type": "p",
-     "text": "Shaykh Mahmud Halabi (may God have mercy upon him), in cooperation with eminent authorities and insightful, compassionate experts, became aware of the danger of the infiltration of the false Baha'i creed among Iranian youth through deceitful stratagems."
+     "text": "شيخ محمود حلبي (رحمة الله عليه) با همكاري مراجع برجسته و كارشناسان تيزبين دلسوز، متوجه خطر نفوذ مذهب دروغين بهائيت در بين جوانان ايراني با ترفندهاي دسيسه آميز شد.",
+     "quote_lang": "ar"
     },
     {
      "type": "p",
-     "text": "\"The whole of Shaykh Mahmud Halabi's discourse was this: 'Our duty today is confined to this alone, that we struggle against the Baha'is.'\""
+     "text": "\"The whole of Shaykh Mahmud Halabi's discourse was this: 'Our duty today is confined to this alone, that we struggle against the Baha'is.'\"",
+     "trans_of_prev": true
     },
     {
      "type": "p",
@@ -4483,7 +4515,11 @@
     },
     {
      "type": "p",
-     "text": "The accursed Satan (may God's curse be upon him), this thirty- or forty-thousand-year-old old man, is everything: he is a cleric, he is a pulpit orator, he is a philosopher, he is a sage. This one without father or mother knows what to do, and he knows which is the vein and which the sinew, so as to cut it. He knows what the jugular vein is, so as to strike it with the lancet."
+     "text": "The accursed Satan (may the curse of God be upon him), this old man of thirty or forty thousand years — he is everything: he is a mullah, he is a preacher, he is a philosopher, he is a sage."
+    },
+    {
+     "type": "p",
+     "text": "This fatherless and motherless one knows what to do, and he knows which sinew and vein to sever. He knows what the jugular vein is, so that he may strike it with the lancet."
     },
     {
      "type": "p",
@@ -4575,7 +4611,11 @@
     },
     {
      "type": "p",
-     "text": "It has been said that Mr. Khomeini, unlike all the other maraji', was distrustful of the Hojjatiyeh Society in the years before the victory of his revolution and opposed it. Yet what is certain is that the Hojjatiyeh Society was effective and beneficial not only in the struggle against Baha'ism, but also, in a broader sphere, in the institutionalization of many religious teachings among the youth."
+     "text": "It has been said that Mr. Khomeini, unlike all the other marajiʿ in the years before the victory of his revolution, was suspicious of the Hojjatiyeh Society and opposed it."
+    },
+    {
+     "type": "p",
+     "text": "But what is certain is that the Hojjatiyeh Society was effective and beneficial not only in the struggle against Baha’ism, but also in a broader sphere, in institutionalizing many religious teachings among the youth."
     },
     {
      "type": "p",
@@ -4683,11 +4723,7 @@
     },
     {
      "type": "p",
-     "text": "and"
-    },
-    {
-     "type": "p",
-     "text": "there shall remain no family that has a share in state and sovereignty except that it shall attain sovereignty and rule before our [rule]; so that, when they see the way and manner of our rule, they may not be able to say: \"Had we attained sovereignty and rule, we would have acted as they did.\" And this is the meaning of the saying of God (Most High): \"And the outcome belongs to the God-fearing.\""
+     "text": "And no family shall remain that has had a share in state and sovereignty, except that they shall attain sovereignty and rule before [the rule of] us; so that when they see the path and manner of our rule, they will not be able to say: “Had we attained sovereignty and rule, we would have acted as they did.” And this is [the meaning of] the saying of God (Most High): “And the outcome belongs to the God-fearing.”"
     },
     {
      "type": "p",
@@ -4699,7 +4735,11 @@
     },
     {
      "type": "p",
-     "text": "Pay attention: under the name of the Sahib al-Zaman (peace be upon him), lately — I do not know whether you have noticed or not — I do not wish to say that this is directly related to them; I do not know, this must be examined as to where it comes from. The pictures of the Imam [Khomeini] in the shops have become very few, and the slogans of \"O Sahib al-Zaman (may God's blessings be upon him)\" have appeared. Well, they may say your guardianship is weak, you are opposed to the Imam of the Age (peace be upon him); put this nonsense aside... The problem is that under this name you want to weaken the station of leadership... You have made this a cover so that you consign that to oblivion... because this \"O Sahib al-Zaman\" takes the name away from the living leader and his deputy."
+     "text": "“Pay attention: under the name of the Master of the Age (may our souls be sacrificed for him), lately — I do not know whether you have noticed or not — I do not want to say that this is directly related to them; I do not know, this must be examined as to where it comes from. The pictures of the Imam [Khomeini] in the shops have become very few, and the slogans of ‘O Master of the Age (may God’s blessings be upon him)’ have appeared. Well, they may say your guardianship is weak, you are opposed to the Imam of the Age (may our souls be sacrificed for him); put these nonsense aside...”"
+    },
+    {
+     "type": "p",
+     "text": "“The problem is that under this name you want to weaken the position of the leadership... You have made this a cover so that you may consign that to oblivion... Because this ‘O Master of the Age’ — you should name the living leader and his deputy instead of it.”"
     },
     {
      "type": "p",
@@ -4735,7 +4775,11 @@
     },
     {
      "type": "p",
-     "text": "Sometimes a just person makes mistakes; the blood of the people, the property of the people, the honor of the people, the sanctity of the people cannot be given into the hands of someone who errs. It cannot be entrusted to someone who has whims and desires; the sanctity of the people, the honor of the people, must be entrusted... it must be given to someone who does not sin; to someone who does not err and make mistakes. In short, to someone who is infallible... God willing, by the help of God and the grace of God, that Islamic ruler, that divine ruler who is infallible from error and mistake and infallible from every sin; His Holiness Baqiyyat Allah al-A'zam, Wali Allah al-A'zam, the Imam of the Age (may our souls be a ransom for the dust of his threshold), will appear, for he possesses the qualification of a ruler. Then the ruler himself will come forward... Find one infallible leader... a leadership that can administer society. On the point of infallibility, not justice; justice is not enough... Show that Islamic ruler..."
+     "text": "“The just one sometimes makes mistakes; the blood of the people, the property of the people, the honor of the people, the dignity of the people cannot be entrusted to someone who errs. It cannot be entrusted to someone who has whims and desires; the dignity of the people, the honor of the people must be entrusted to someone... it must be given to someone who does not commit sin; to someone who does not err and make mistakes. In short, to someone who is infallible...”"
+    },
+    {
+     "type": "p",
+     "text": "“If God wills—by the help of God and the grace of God—that Islamic ruler, that divine ruler who is infallible from error and mistake and infallible from every sin, His Holiness Baqiyyat Allah al-A‘zam, Wali Allah al-A‘zam, the Imam of the Time (may our souls be a ransom for the dust of his threshold), appears, for he is the very instance of a ruler. At that time, the ruler himself will step forward... Find an infallible leader... a leadership that can administer society. On the point of infallibility, not justice; justice is not sufficient... Show that Islamic ruler...”."
     },
     {
      "type": "p",
@@ -4751,11 +4795,17 @@
     },
     {
      "type": "p",
-     "text": "The reason for the necessity of infallibility is that if he were not infallible, there would be no security against his entering into some of what people enter into in committing forbidden acts through the dominance of desires. And if he were to enter into any sin, he would need someone to carry out upon him the prescribed punishments that God has ordained, and it is not permissible that the Imam over the people be one who enforces them while himself being of such a character as to commit sins. And the reason for his being the most knowledgeable of people is that if he were not knowledgeable in all that is lawful and unlawful and in the branches of knowledge that people need in the affairs of their religion and their world, there would be no security against his overturning the laws of God, His ordinances, and His prescribed punishments, such that he would amputate the one upon whom amputation is not incumbent, and kill and crucify the thief, and impose the prescribed punishment and flogging upon the one who wages war."
+     "text": "The reason for the necessity of infallibility is this: if he were not infallible, there would be no security against his falling into some of what people fall into of committing prohibited acts through the dominance of desires. Then, if he were to fall into any sin, he would need someone to impose upon him the prescribed punishments that God has ordained, and it is not permissible that one who is in such a state of committing sins should be an Imam over the people, carrying out for them [the commands of God]."
     },
     {
      "type": "p",
-     "text": "The reason for the obligation of \"infallibility\" in the leader is that if the leader is not \"infallible,\" there is the fear that he, like other people, will become contaminated by corruptions and commit forbidden acts, or that passions will gain mastery over him; and whenever he commits such things, it becomes necessary for someone else to carry out the limits of God upon him."
+     "text": "وَ الْعِلَّةُ فِي أَنْ يَكُونَ أَعْلَمَ النَّاسِ: أَنَّهُ إِنْ لَمْ يَكُنْ عَالِماً بِجَمِيعِ الْحَلَالِ وَ الْحَرَامِ وَ فُنُونِ الْعُلُومِ الَّتِي يَحْتَاجُ النَّاسُ إِلَيْهَا فِي أُمُورِ دِينِهِمْ وَ دُنْيَاهُمْ لَمْ يُؤْمَنْ مِنْهُ أَنْ يُقَلِّبَ شَرَائِعَ اللَّهِ وَ أَحْكَامَهُ وَ حُدُودَهُ، فَيَقْطَعَ مَنْ لَا يَجِبُ عَلَيْهِ الْقَطْعُ، وَ يَقْتُلَ وَ يَصْلِبَ السَّارِقَ، وَ يَحُدَّ وَ يَضْرِبَ الْمُحَارِبَ.",
+     "quote_lang": "ar"
+    },
+    {
+     "type": "p",
+     "text": "The reason for the obligation of \"infallibility\" in the leader is that if the leader is not \"infallible,\" there is the fear that he, like other people, will become contaminated by corruptions and commit forbidden acts, or that passions will gain mastery over him; and whenever he commits such things, it becomes necessary for someone else to carry out the limits of God upon him.",
+     "trans_of_prev": true
     },
     {
      "type": "p",
@@ -4887,11 +4937,13 @@
     },
     {
      "type": "p",
-     "text": "The Holy Qur'an says: “O you who believe, fulfil your contracts.”"
+     "text": "قرآن مى‌فرمايد: «يا أَيُّهَا الَّذينَ آمَنُوا أَوْفُوا بِالْعُقُودِ».",
+     "quote_lang": "ar"
     },
     {
      "type": "p",
-     "text": "One of the points at which religiosity is separated from politics is precisely this."
+     "text": "One of the points at which religiosity is separated from politics is precisely this.",
+     "trans_of_prev": true
     },
     {
      "type": "p",
@@ -5056,11 +5108,7 @@
     },
     {
      "type": "p",
-     "text": "And"
-    },
-    {
-     "type": "p",
-     "text": "He commanded Abraham (peace be upon him) to slaughter his son, but He did not will that he slaughter him; and had He willed it, the will of Abraham would not have overcome the will of God (Most High)."
+     "text": "And God commanded Abraham (peace be upon him) to cut off the head of his son, but He did not will that he cut off his head; and if He had willed it, the will of Abraham would not have prevailed over the will of God (Most High)."
     },
     {
      "type": "p",

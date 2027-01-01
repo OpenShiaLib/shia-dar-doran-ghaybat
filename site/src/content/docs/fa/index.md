@@ -48,7 +48,7 @@ hero:
     <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">۲- صبر و انتظار در کتاب الغیبة شیخ نعمانی</span></a></li>
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">۳- پرهیز از فعالیت سیاسی در آثار شیخ صدوق</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">۴- اندیشه سیاست‌گریزی در عصر اجتهاد و شیخ مفید</span></a></li>
-    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">۵- دیدگاه سید مرتضی علم‌الهدی درباره حکومت در غیبت</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">۵- دیدگاه سید مرتضی علم‌الهدی در باره حکومت در غیبت</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">۶- سیاست‌گریزی فقهای شیعه پس از شیخ مفید و طوسی</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">۷- محقق کرکی و تحول عصر صفویه</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">۸- مخالفت مقدس اردبیلی با اسلام حکومتی در صفویه</span></a></li>
@@ -72,6 +72,6 @@ hero:
     <li><a class="eshia-toc-link" href="./026-ch-026/"><span class="eshia-toc-num">26</span><span class="eshia-toc-title">۲۶- شرح حال سید محمدکاظم شریعتمداری</span></a></li>
     <li><a class="eshia-toc-link" href="./027-ch-027/"><span class="eshia-toc-num">27</span><span class="eshia-toc-title">۲۷- شرح حال سید حسن طباطبائی قمی</span></a></li>
     <li><a class="eshia-toc-link" href="./028-ch-028/"><span class="eshia-toc-num">28</span><span class="eshia-toc-title">۲۸- نهی از توجیه ستم در کلام امام صادق</span></a></li>
-    <li><a class="eshia-toc-link" href="./029-ch-029/"><span class="eshia-toc-num">29</span><span class="eshia-toc-title">۲۹- دیدگاه سید جعفر موسوی خورشیدی درباره پرهیز از تقابل</span></a></li>
+    <li><a class="eshia-toc-link" href="./029-ch-029/"><span class="eshia-toc-num">29</span><span class="eshia-toc-title">۲۹- دیدگاه سید جعفر موسوی خورشیدی در باره پرهیز از تقابل</span></a></li>
   </ol>
 </section>

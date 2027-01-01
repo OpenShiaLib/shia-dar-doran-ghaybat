@@ -14,7 +14,7 @@ status: published
 source_frozen: true
 canonical_baseline: "canonical-v1"
 frozen_at: "2026-12-24"
-canonical_fingerprint: "54c0bdeeff3f3190007b07e73865edf029fe9cea8c672739ef0fcb5b79d776be"
+canonical_fingerprint: "710a33f26fed3cab5a51a6f3d3c310c39c0e5f5c000a6e69f907fcb7887a2bd7"
 outputs:
   web: published   # Astro Starlight static site from content/
   pdf: published   # ConTeXt LMTX printable PDF
